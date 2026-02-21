@@ -1,0 +1,49 @@
+# Hacking-OS-Ultra Enterprise Gitignore
+
+# 🎥 Media (Excluding videos per user request)
+*.mp4
+*.mov
+*.avi
+*.wmv
+*.flv
+*.mkv
+workspace/apps/the-gilded-mile/output/
+workspace/apps/the-gilded-mile/temp/
+
+# 🧠 AI Models & Weights (Too large for GitHub)
+*.pt
+*.pth
+*.ckpt
+*.onnx
+models/
+engines/**/checkpoints/
+
+# 📦 Dependencies
+node_modules/
+dist/
+build/
+.next/
+out/
+npm-debug.log*
+
+# 🐍 Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+.env
+
+# ⚙️ OS & Tools
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# 🐚 Infrastructure
+openclaw/data/
+openclaw/config/*.bak
+openclaw/config/*.bak.*
+yolov8n.pt
